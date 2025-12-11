@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Welcome | Password Generator</title>
+
+ <style>
+  body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #6c5fcb, #283763);
+    font-family: 'Poppins', sans-serif;
+    color: #fff;
+
+    /* ⬇ PAGE FADE-IN */
+    opacity: 0;
+    animation: fadeIn 0.8s ease-in forwards;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .container {
+    text-align: center;
+    padding: 40px;
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(6px);
+    border-radius: 14px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.5);
+    width: 90%;
+    max-width: 450px;
+
+    /* Card Entrance Animation */
+    transform: scale(0.9);
+    animation: zoomIn 0.7s ease-out forwards;
+  }
+
+  @keyframes zoomIn {
+    from { transform: scale(0.9); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+  }
+
+  h1 {
+    font-size: 28px;
+    margin-bottom: 20px;
+  }
+
+  p {
+    font-size: 15px;
+    margin-bottom: 30px;
+    color: #d1d5db;
+  }
+
+  .btn {
+    display: inline-block;
+    background: linear-gradient(90deg, #7c3aed, #4f46e5);
+    padding: 12px 22px;
+    border-radius: 10px;
+    color: white;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.2s;
+
+    /* smooth hover */
+    animation: fadeBtn 1s ease-in forwards;
+  }
+
+  .btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 20px rgba(124,58,237,0.4);
+  }
+</style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>🔐 Welcome to Password Generator</h1>
+    <p>Create strong, secure passwords instantly using our advanced generator.</p>
+    <a href="generator.html" class="btn">Go to Generator</a>
+  </div>
+
+</body>
+</html>
